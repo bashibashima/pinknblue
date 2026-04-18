@@ -1,0 +1,29 @@
+# WordPress core
+wp-admin/
+wp-includes/
+
+# Uploads (user-generated content)
+wp-content/uploads/
+
+# Cache & logs
+wp-content/cache/
+*.log
+
+# Config file (sensitive)
+wp-config.php
+
+# Node / PHP dependencies
+node_modules/
+vendor/
+
+# Ignore ALL plugins (keep only custom if any)
+wp-content/plugins/*
+!wp-content/plugins/your-custom-plugin/
+
+# Ignore ALL themes (keep only your custom theme)
+wp-content/themes/*
+!wp-content/themes/storefront-child/
+
+# OS files
+.DS_Store
+Thumbs.db
